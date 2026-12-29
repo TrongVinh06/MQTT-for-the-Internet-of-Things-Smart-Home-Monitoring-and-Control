@@ -1,0 +1,44 @@
+# Create corresponding users with mosquitto_passwd (README). These rules make
+# each component's permissions visible and demonstrate least-privilege access.
+user sensor
+topic write home/+/sensors/#
+topic write home/power/status
+topic write home/status/sensor-simulator/availability
+
+user controller
+topic read home/+/sensors/#
+topic read home/power/status
+topic read home/mode/anti-theft/set
+topic read home/mode/anti-theft/state
+topic write home/devices/+/command
+topic write home/alerts/#
+topic write home/mode/anti-theft/state
+topic write home/status/controller/#
+
+user device
+topic read home/devices/+/command
+topic write home/devices/+/state
+topic write home/status/device-simulator/availability
+
+user dashboard
+topic read home/#
+topic write home/status/dashboard/availability
+topic write home/mode/anti-theft/set
+topic write home/living-room/sensors/motion
+topic write home/living-room/sensors/smoke
+topic write home/living-room/sensors/temperature
+topic write home/living-room/sensors/humidity
+topic write home/power/status
+topic write home/devices/robot/command
+topic write home/devices/siren/command
+
+user robot
+topic write home/devices/robot/command
+topic write home/status/robot-scheduler/availability
+
+user demo
+topic readwrite home/lab/qos/#
+topic write home/mode/anti-theft/set
+topic write home/living-room/sensors/#
+topic write home/power/status
+topic write home/devices/robot/command

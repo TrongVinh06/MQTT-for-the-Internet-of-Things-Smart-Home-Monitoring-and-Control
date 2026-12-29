@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+logs/
+*.log
+mosquitto/passwd
+mosquitto/acl
+mosquitto/secure.conf
+mosquitto/certs/
+mosquitto/data/*
+!mosquitto/data/.gitkeep
+.DS_Store

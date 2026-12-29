@@ -1,0 +1,11 @@
+# Copy and edit paths for the machine before starting Mosquitto.
+listener 8883 127.0.0.1
+protocol mqtt
+allow_anonymous false
+password_file C:/mqtt-lab/mosquitto/passwd
+acl_file C:/mqtt-lab/mosquitto/acl
+certfile C:/mqtt-lab/mosquitto/certs/server.crt
+keyfile C:/mqtt-lab/mosquitto/certs/server.key
+tls_version tlsv1.2
+require_certificate false
+log_type all

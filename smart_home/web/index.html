@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ec">
+  <title>Home Circuit — Nhà thông minh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/dashboard.css">
+  <script src="/assets/dashboard.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 13h4l3-8 5 15 3-9h5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/><path d="M8 2v6m8 1v6m-6 1v6"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M5 17h14l-2-3V9a5 5 0 0 0-10 0v5zM10 20h4"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6"/><rect x="2" y="16" width="6" height="6"/><rect x="16" y="16" width="6" height="6"/><path d="M12 8v4H5v4m7-4h7v4"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><path d="M9 14.5V5a3 3 0 0 1 6 0v9.5a5 5 0 1 1-6 0z"/><path d="M12 8v9"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2c-2 4-8 9-8 14a8 8 0 0 0 16 0c0-5-6-10-8-14z"/><path d="M8 16a4 4 0 0 0 4 4"/></symbol>
+    <symbol id="i-motion" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9m9-9a6.4 6.4 0 0 1 0 9M4 4a11.3 11.3 0 0 0 0 16M20 4a11.3 11.3 0 0 1 0 16"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7z"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 2c2 5 7 7 7 13a7 7 0 0 1-14 0c0-4 2-7 5-10 0 4 2 5 2 5s3-3 0-8z"/></symbol>
+    <symbol id="i-light" viewBox="0 0 24 24"><path d="M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7l-1 2H9zM9 20h6m-5 3h4"/></symbol>
+    <symbol id="i-robot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5 9h14m-9 8h4"/><circle cx="12" cy="6" r="1"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 3"/></symbol>
+    <symbol id="i-ac" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="10" rx="2"/><path d="M5 10h14M7 16c-2 2 2 3 0 5m5-5c-2 2 2 3 0 5m5-5c-2 2 2 3 0 5"/></symbol>
+    <symbol id="i-humidifier" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="11" rx="2"/><path d="M9 8c-2-2 2-3 0-6m5 6c-2-2 2-3 0-6M8 18h8"/></symbol>
+    <symbol id="i-sprinkler" viewBox="0 0 24 24"><path d="M12 2v5m-6 4a6 6 0 0 1 12 0H6zm-1 4-2 3m7-3-1 5m5-5 1 5m4-5 2 3"/></symbol>
+    <symbol id="i-smoke" viewBox="0 0 24 24"><ellipse cx="12" cy="8" rx="9" ry="4"/><path d="M4 9v4c0 5 16 5 16 0V9M8 13h8M10 18v3m4-3v3"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 19V6h18v13M3 15h18M6 10h5v5H6zm7 0h5v5h-5zM3 19v2m18-2v2"/></symbol>
+    <symbol id="i-dining" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M3 3v7m-2-7v5c0 2 4 2 4 0V3m-2 7v11M21 3c-3 3-3 8 0 9v9"/></symbol>
+    <symbol id="i-room" viewBox="0 0 24 24"><path d="M3 20V5h12v15M3 14h18v6m-3-6V9h3v5M6 20v2m12-2v2"/></symbol>
+  </svg>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview">
+        <span class="brand-logo"><img src="/assets/smart-home-logo.png" alt=""></span>
+        <span><strong>Home Circuit</strong><small>SMART HOME</small></span>
+      </a>
+      <div class="side-label">BẢNG ĐIỀU KHIỂN</div>
+      <nav class="side-nav" aria-label="Điều hướng">
+        <a class="selected" href="#overview"><svg><use href="#i-grid"/></svg>Tổng quan</a>
+        <a href="#house-map"><svg><use href="#i-home"/></svg>Sơ đồ nhà</a>
+        <a href="#sensors"><svg><use href="#i-wave"/></svg>Cảm biến</a>
+        <a href="#devices"><svg><use href="#i-sliders"/></svg>Thiết bị</a>
+        <a href="#scenarios"><svg><use href="#i-bolt"/></svg>Kịch bản</a>
+        <a href="#alerts"><svg><use href="#i-bell"/></svg>Cảnh báo</a>
+        <a href="#network"><svg><use href="#i-network"/></svg>Mạng MQTT</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="side-label">PHIÊN LÀM VIỆC</span>
+        <div class="session"><span class="session-icon"><svg><use href="#i-home"/></svg></span><span><strong>Nhà mô phỏng</strong><small>Home Circuit / 01</small></span></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topline">
+        <div class="breadcrumb"><span>Home Circuit</span><b>/</b><strong>Điều khiển</strong></div>
+        <div class="top-meta"><span class="connection" id="connectionBadge"><i></i><span id="connectionText">Đang kết nối</span></span><time id="clockText">--:--</time></div>
+      </header>
+      <section id="overview" class="overview">
+        <div class="page-heading">
+          <div><div class="section-index"><span>01</span> TỔNG QUAN</div><h1>Nhà thông minh</h1><p>Theo dõi môi trường và điều khiển thiết bị trong nhà.</p></div>
+          <div class="house-status" id="houseStatus"><span class="status-square"></span><div><small>TRẠNG THÁI NHÀ</small><strong id="projectStatus">Đang chờ bộ điều khiển</strong></div></div>
+        </div>
+        <section id="sensors" class="sensors">
+          <div class="section-heading"><h2>Cảm biến</h2><span id="updatedAt">Chờ dữ liệu MQTT</span></div>
+          <div class="sensor-grid">
+            <article class="sensor-card temp">
+              <div class="card-top"><span class="icon-box"><svg><use href="#i-temp"/></svg></span><span class="card-number">01</span></div>
+              <h3>Nhiệt độ</h3><div class="reading" id="temperatureValue">— <small>°C</small></div>
+              <div class="card-foot"><span id="acModeLabel">Chờ điều hòa</span><label class="metric-input"><input id="tempInput" type="number" min="0" max="50" step=".5" value="29" aria-label="Nhiệt độ mô phỏng"><button onclick="setMetric('temperature','tempInput')">Gửi</button></label></div>
+            </article>
+            <article class="sensor-card humidity">
+              <div class="card-top"><span class="icon-box"><svg><use href="#i-drop"/></svg></span><span class="card-number">02</span></div>
+              <h3>Độ ẩm</h3><div class="reading" id="humidityValue">— <small>%</small></div>
+              <div class="card-foot"><span id="humidifierModeLabel">Chờ máy tạo ẩm</span><label class="metric-input"><input id="humidityInput" type="number" min="0" max="100" value="30" aria-label="Độ ẩm mô phỏng"><button onclick="setMetric('humidity','humidityInput')">Gửi</button></label></div>
+            </article>
+            <article class="sensor-card motion">
+              <div class="card-top"><span class="icon-box"><svg><use href="#i-motion"/></svg></span><span class="card-number">03</span></div>
+              <h3>Chuyển động</h3><div class="reading reading-text" id="motionValue">Chưa có</div>
+              <div class="card-foot"><span id="motionHint">Tín hiệu cảm biến</span><button class="small-button" onclick="sendAction('motion',{detected:true})">Gửi tín hiệu</button></div>
+            </article>
+            <article class="sensor-card smoke">
+              <div class="card-top"><span class="icon-box"><svg><use href="#i-smoke"/></svg></span><span class="card-number">04</span></div>
+              <h3>Khói</h3><div class="reading reading-text" id="smokeValue">Chờ</div>
+              <div class="card-foot"><span id="smokeHint">Tín hiệu gần nhất</span><span class="pair-buttons"><button class="small-button" onclick="sendAction('fire',{})">Gửi khói</button><button class="small-button" onclick="sendAction('smoke_clear',{})">Hết khói</button></span></div>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <div class="workspace-grid">
+        <section class="board plan-board" id="house-map" aria-labelledby="planTitle">
+          <div class="board-head"><div><div class="section-index"><span>02</span> MẶT BẰNG</div><h2 id="planTitle">Sơ đồ căn nhà</h2></div><span class="label-box">TẦNG 01</span></div>
+          <p class="plan-intro">Đối chiếu ký hiệu trên mặt bằng với chú giải bên cạnh. Xanh là đang hoạt động, cam là có cảnh báo.</p>
+          <div class="blueprint-layout">
+            <div class="blueprint-sheet">
+              <div class="drawing-caption"><span>MB–01 / MẶT BẰNG</span><button class="zoom-plan" type="button" onclick="openPlan()">Phóng to ↗</button></div>
+              <svg class="floor-drawing" viewBox="0 0 780 526" role="img" aria-label="Mặt bằng tầng 01 nhìn từ trên, gồm năm phòng và các thiết bị đánh số 01 đến 07.">
+                <defs>
+                  <pattern id="wallHatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v5" stroke="#68716a" stroke-width="1.2"/></pattern>
+                </defs>
+                <rect width="780" height="526" fill="#fff"/>
+                <g class="plan-guides" fill="none">
+                  <path d="M48 48V17 M410 48V17 M740 48V17 M48 24H740 M48 48H18 M48 270H18 M48 488H18 M24 48V488"/>
+                  <path d="m44 28 8-8m354 8 8-8m322 8 8-8M20 52l8-8m-8 230 8-8m-8 226 8-8"/>
+                </g>
+                <g class="plan-furniture" fill="none">
+                  <g>
+                    <rect x="63" y="105" width="48" height="94" rx="2"/><path d="M72 107v90m0-60h37m-37 30h37M64 112h8m-8 80h8"/>
+                    <rect x="139" y="129" width="52" height="39" rx="3"/>
+                    <rect x="194" y="79" width="80" height="9"/><path d="M201 82h66"/>
+                  </g>
+                  <g>
+                    <rect x="503" y="89" width="143" height="132"/><rect x="511" y="96" width="60" height="28" rx="3"/><rect x="578" y="96" width="60" height="28" rx="3"/>
+                    <path d="M503 131h143m-143 8h143m-10 0v82"/><rect x="465" y="94" width="28" height="29"/><rect x="657" y="94" width="28" height="29"/>
+                    <rect x="699" y="143" width="29" height="78"/><path d="M704 148v68m0-34h24"/>
+                  </g>
+                  <g>
+                    <rect x="91" y="348" width="123" height="66" rx="5"/><path d="M104 346v-14h31v14m28 0v-14h31v14m-90 70v14h31v-14m28 0v14h31v-14"/>
+                    <path d="M88 358h-12v42h12m129-42h12v42h-12"/>
+                  </g>
+                  <g>
+                    <rect x="290" y="337" width="112" height="46"/><rect x="305" y="341" width="53" height="26"/><path d="M323 369h19m-33 7h44"/>
+                    <path d="M319 389q-8 0-8 9v13q0 8 9 8h26q9 0 9-8v-13q0-9-8-9z"/>
+                    <circle cx="333" cy="426" r="3"/><path d="M333 419v7m-15 3 15-3 15 3"/>
+                  </g>
+                  <g>
+                    <rect x="646" y="351" width="65" height="33"/><rect x="652" y="356" width="53" height="23" rx="3"/>
+                  </g>
+                </g>
+                <g class="wall-sections" fill="url(#wallHatch)">
+                  <rect x="42" y="42" width="704" height="12"/><rect x="42" y="482" width="388" height="12"/><rect x="478" y="482" width="268" height="12"/>
+                  <rect x="42" y="54" width="12" height="428"/><rect x="734" y="54" width="12" height="428"/>
+                  <rect x="404" y="54" width="12" height="126"/><rect x="404" y="228" width="12" height="42"/>
+                  <rect x="54" y="264" width="52" height="12"/><rect x="154" y="264" width="164" height="12"/>
+                  <rect x="366" y="264" width="180" height="12"/><rect x="594" y="264" width="140" height="12"/>
+                  <rect x="264" y="276" width="12" height="206"/><rect x="504" y="276" width="12" height="206"/>
+                </g>
+                <g class="plan-windows" fill="none">
+                  <path d="M145 42h130v12H145zM151 46h118m-118 4h118 M491 42h130v12H491zM497 46h118m-118 4h118"/>
+                  <path d="M42 350h12v88H42zM46 355v78m4-78v78 M734 332h12v91h-12zM738 337v81m4-81v81"/>
+                </g>
+                <g class="plan-doors" fill="none">
+                  <path d="M410 180h48a48 48 0 0 1-48 48 M106 270v48a48 48 0 0 0 48-48 M318 270v48a48 48 0 0 0 48-48 M546 270v48a48 48 0 0 0 48-48 M430 488v-48a48 48 0 0 1 48 48"/>
+                </g>
+                <g class="plan-room-label"><text x="140" y="242">PHÒNG KHÁCH</text><text x="493" y="245">PHÒNG NGỦ</text><text x="91" y="458">PHÒNG ĂN</text><text x="294" y="460">PHÒNG KHÁC</text><text x="551" y="460">PHÒNG GIẶT</text><text x="421" y="516" class="entry-label">LỐI VÀO</text></g>
+                <g class="plan-pin" data-marker="mapAc" transform="translate(100 77)"><rect x="-13" y="-13" width="26" height="26"/><use href="#i-ac" x="-10" y="-10" width="20" height="20"/><text x="17" y="-7">01</text></g>
+                <g class="plan-pin" data-marker="mapHumidifier" transform="translate(354 231)"><rect x="-13" y="-13" width="26" height="26"/><use href="#i-humidifier" x="-10" y="-10" width="20" height="20"/><text x="17" y="-7">02</text></g>
+                <g class="plan-pin" data-marker="mapLight" transform="translate(231 151)"><rect x="-13" y="-13" width="26" height="26"/><use href="#i-light" x="-10" y="-10" width="20" height="20"/><text x="17" y="-7">03</text></g>
+                <g class="plan-pin" data-marker="mapSmoke" transform="translate(335 101)"><rect x="-13" y="-13" width="26" height="26"/><use href="#i-smoke" x="-10" y="-10" width="20" height="20"/><text x="17" y="-7">04</text></g>
+                <g class="plan-pin" data-marker="mapSprinkler" transform="translate(287 192)"><rect x="-13" y="-13" width="26" height="26"/><use href="#i-sprinkler" x="-10" y="-10" width="20" height="20"/><text x="17" y="-7">05</text></g>
+                <g class="plan-pin" data-marker="mapMotion" transform="translate(72 234)"><rect x="-13" y="-13" width="26" height="26"/><use href="#i-motion" x="-10" y="-10" width="20" height="20"/><text x="17" y="-7">06</text></g>
+                <g class="plan-pin" data-marker="mapRobot" transform="translate(456 436)"><rect x="-13" y="-13" width="26" height="26"/><use href="#i-robot" x="-10" y="-10" width="20" height="20"/><text x="17" y="-7">07</text></g>
+              </svg>
+            </div>
+            <aside class="plan-legend" aria-label="Chú giải thiết bị">
+              <h3>Chú giải</h3>
+              <div class="legend-row" id="mapAc"><span class="legend-number">01</span><svg><use href="#i-ac"/></svg><span><strong>Điều hòa hai chiều</strong><small>Chờ trạng thái</small></span></div>
+              <div class="legend-row" id="mapHumidifier"><span class="legend-number">02</span><svg><use href="#i-humidifier"/></svg><span><strong>Máy tạo ẩm</strong><small>Chờ trạng thái</small></span></div>
+              <div class="legend-row" id="mapLight"><span class="legend-number">03</span><svg><use href="#i-light"/></svg><span><strong>Đèn</strong><small>Chờ trạng thái</small></span></div>
+              <div class="legend-row" id="mapSmoke"><span class="legend-number">04</span><svg><use href="#i-smoke"/></svg><span><strong>Cảm biến khói</strong><small>Chờ trạng thái</small></span></div>
+              <div class="legend-row" id="mapSprinkler"><span class="legend-number">05</span><svg><use href="#i-sprinkler"/></svg><span><strong>Vòi phun trần</strong><small>Chờ trạng thái</small></span></div>
+              <div class="legend-row" id="mapMotion"><span class="legend-number">06</span><svg><use href="#i-motion"/></svg><span><strong>Cảm biến chuyển động</strong><small>Chờ trạng thái</small></span></div>
+              <div class="legend-row" id="mapRobot"><span class="legend-number">07</span><svg><use href="#i-robot"/></svg><span><strong>Robot hút bụi</strong><small>Chờ trạng thái</small></span></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="board quick-board" aria-labelledby="quickTitle">
+          <div class="board-head"><div><div class="section-index"><span>03</span> ĐIỀU KHIỂN</div><h2 id="quickTitle">Thao tác nhanh</h2></div></div>
+          <div class="quick-row">
+            <span class="quick-icon"><svg><use href="#i-shield"/></svg></span>
+            <div class="quick-copy"><strong>Chống trộm</strong><small id="securityDetail">Chế độ thường</small></div>
+            <button class="switch" id="securitySwitch" role="switch" aria-checked="false" aria-label="Chống trộm" onclick="toggleSecurity()"></button>
+          </div>
+          <div class="quick-row">
+            <span class="quick-icon"><svg><use href="#i-robot"/></svg></span>
+            <div class="quick-copy"><strong>Robot hút bụi</strong><small id="robotState">Chờ trạng thái</small></div>
+            <div class="pair-buttons"><button class="small-button" onclick="sendAction('robot',{start:true})">Chạy</button><button class="small-button" onclick="sendAction('robot',{start:false})">Dừng</button></div>
+          </div>
+          <div class="quick-row">
+            <span class="quick-icon"><svg><use href="#i-bell"/></svg></span>
+            <div class="quick-copy"><strong>Còi báo động</strong><small id="sirenState">Chờ trạng thái</small></div>
+            <button class="small-button" onclick="sendAction('siren_off',{})">Tắt còi</button>
+          </div>
+          <div class="quick-note"><svg><use href="#i-clock"/></svg><span>Lịch robot mặc định 20:00 mỗi ngày</span></div>
+        </section>
+      </div>
+
+      <section id="devices" class="board devices-board">
+        <div class="board-head"><div><div class="section-index"><span>04</span> THIẾT BỊ</div><h2>Trạng thái thiết bị</h2></div><span class="label-box">6 THIẾT BỊ</span></div>
+        <div class="device-grid">
+          <div class="device-tile"><span class="device-name">Điều hòa</span><strong id="acState">Chờ</strong></div>
+          <div class="device-tile"><span class="device-name">Máy tạo ẩm</span><strong id="humidifierState">Chờ</strong></div>
+          <div class="device-tile"><span class="device-name">Đèn</span><strong id="lightState">Chờ</strong></div>
+          <div class="device-tile"><span class="device-name">Còi</span><strong id="sirenTile">Chờ</strong></div>
+          <div class="device-tile"><span class="device-name">Vòi phun</span><strong id="sprinklerState">Chờ</strong></div>
+          <div class="device-tile"><span class="device-name">Robot</span><strong id="robotTile">Chờ</strong></div>
+        </div>
+      </section>
+
+      <div class="bottom-grid">
+        <section class="board" id="scenarios">
+          <div class="board-head"><div><div class="section-index"><span>05</span> MÔ PHỎNG</div><h2>Kịch bản demo</h2></div></div>
+          <div class="scenario-list">
+            <button class="scenario" onclick="sendAction('motion',{detected:true})"><svg><use href="#i-motion"/></svg><span>Chuyển động</span><b>↗</b></button>
+            <button class="scenario fire" onclick="sendAction('fire',{})"><svg><use href="#i-fire"/></svg><span>Phát hiện cháy</span><b>↗</b></button>
+            <button class="scenario" onclick="sendAction('power',{lost:true})"><svg><use href="#i-bolt"/></svg><span>Mất điện lưới</span><b>↗</b></button>
+            <button class="scenario" onclick="sendAction('power',{lost:false})"><svg><use href="#i-bolt"/></svg><span>Khôi phục điện</span><b>↗</b></button>
+          </div>
+        </section>
+        <section class="board" id="alerts">
+          <div class="board-head"><div><div class="section-index"><span>06</span> NHẬT KÝ</div><h2>Cảnh báo</h2></div><div class="alert-actions"><button class="small-button" onclick="previewAlert()">Xem popup</button><button class="small-button" onclick="enableNotifications()">Thông báo</button></div></div>
+          <div id="eventList" class="events"><p class="empty">Chưa có cảnh báo trong phiên này.</p></div>
+        </section>
+      </div>
+      <section class="board network-board" id="network">
+        <div class="board-head"><div><div class="section-index"><span>07</span> KẾT NỐI</div><h2>Mạng MQTT</h2></div><span class="label-box">MQTT 5.0</span></div>
+        <div class="network-stats"><div><small>Topic đang theo dõi</small><strong id="packetCount">0</strong></div><div><small>Thành phần online</small><strong id="onlineCount">0</strong></div><div><small>Broker</small><strong id="brokerState">Đang chờ</strong></div></div>
+      </section>
+      <footer>Home Circuit <span>·</span> Mô phỏng nhà thông minh</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <dialog id="planDialog" class="plan-dialog" aria-labelledby="planDialogTitle">
+    <div class="plan-dialog-head"><h2 id="planDialogTitle">Mặt bằng tầng 01</h2><button type="button" class="small-button" onclick="document.getElementById('planDialog').close()">Đóng ×</button></div>
+  </dialog>
+  <div id="popupStack" class="popup-stack" aria-live="assertive" aria-relevant="additions"></div>
+</body>
+</html>
